@@ -1,0 +1,48 @@
+name: Bug report
+description: The song title is missing, wrong, or the plugin fails to load
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect to see, and what did you see instead?
+    validations:
+      required: true
+
+  - type: input
+    id: cliamp-version
+    attributes:
+      label: cliamp version
+      description: Output of `cliamp --version`
+      placeholder: cliamp version v2.5.0
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: Shown by `cliamp plugins list`
+      placeholder: 1.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: stream-url
+    attributes:
+      label: Stream URL
+      description: The Bridge 90.9 stream URL you are playing
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: >
+        Lines tagged `[bridge909]` from `~/.config/cliamp/plugins.log` and
+        `~/.config/cliamp/cliamp.log`
+      render: text
+    validations:
+      required: false
