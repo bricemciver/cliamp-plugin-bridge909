@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: cliamp issues
+    url: https://github.com/bjarneo/cliamp/issues
+    about: Problems with cliamp itself, rather than this plugin
