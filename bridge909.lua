@@ -1,11 +1,11 @@
 -- bridge909.lua
--- Shows current song info for KTBG - Bridge 90.9 by polling their playlist API
+-- Shows current song info for KTBG - 90.9 The Bridge by polling their playlist API
 
 local p = plugin.register({
     name = "bridge909",
     type = "hook",
     version = "1.1.0",
-    description = "Shows current song for Bridge 90.9 (KTBG) via playlist API",
+    description = "Shows current song for KTBG - 90.9 The Bridge via playlist API",
     -- "control" is needed for cliamp.player.set_stream_title
     permissions = {"control"},
 })
@@ -84,7 +84,7 @@ local function start_polling()
     if timer_id then return end
     fetch_and_show() -- initial fetch
     timer_id = cliamp.timer.every(POLL_INTERVAL, function()
-        -- Only poll if we're still playing a Bridge 90.9 stream
+        -- Only poll while 90.9 The Bridge is still playing
         local path = cliamp.track.path()
         if is_bridge909_stream(path) then
             fetch_and_show()

@@ -5,9 +5,9 @@
 [![cliamp](https://img.shields.io/badge/cliamp-%E2%89%A5%20v2.5.0-blue)](https://github.com/bjarneo/cliamp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A plugin for [cliamp](https://github.com/bjarneo/cliamp) that shows the current song while you listen to [KTBG - Bridge 90.9](https://bridge909.org/).
+A plugin for [cliamp](https://github.com/bjarneo/cliamp) that shows the current song while you listen to [KTBG - 90.9 The Bridge](https://bridge909.org/).
 
-The Bridge 90.9 stream does not carry song titles. This plugin gets them from the station's playlist API and shows them in the player.
+90.9 The Bridge's stream does not carry song titles. This plugin gets them from the station's playlist API and shows them in the player.
 
 ## Requirements
 
@@ -42,7 +42,7 @@ If you upgrade from v1.0.0, cliamp asks you to approve the plugin again because 
 
 ## Usage
 
-Play the Bridge 90.9 stream in cliamp. You can find it with the radio browser (press `R` and search for "The Bridge"), or you can play the stream URL directly:
+Play 90.9 The Bridge in cliamp. You can find it with the radio browser (press `R` and search for "The Bridge"), or you can play the stream URL directly:
 
 ```sh
 cliamp https://live.amperwave.net/manifest/publictv19-ktbgfmaac-hlsc1.m3u8
@@ -52,7 +52,7 @@ The plugin turns on when the stream path contains `bridge909` or `ktbgfm`, so it
 
 ## How it works
 
-While a Bridge 90.9 stream plays, the plugin polls `https://bridge909.org/api/playlist` every 30 seconds. It sets the most recent song as the stream title with `cliamp.player.set_stream_title`, so the song shows in the player as ICY metadata would.
+While 90.9 The Bridge plays, the plugin polls `https://bridge909.org/api/playlist` every 30 seconds. It sets the most recent song as the stream title with `cliamp.player.set_stream_title`, so the song shows in the player as ICY metadata would.
 
 cliamp clears a plugin's stream title when a new track starts or playback stops. The plugin sets it again in both cases.
 
