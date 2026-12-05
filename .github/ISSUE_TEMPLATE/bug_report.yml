@@ -32,7 +32,7 @@ body:
     id: stream-url
     attributes:
       label: Stream URL
-      description: The Bridge 90.9 stream URL you are playing
+      description: The 90.9 The Bridge stream URL you are playing
     validations:
       required: false
 

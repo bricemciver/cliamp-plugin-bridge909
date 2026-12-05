@@ -6,6 +6,11 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Refer to the station as "KTBG - 90.9 The Bridge", the name it uses on air, in
+  the plugin description and docs.
+
 ## [1.1.0] - 2026-12-05
 
 ### Added
@@ -28,7 +33,7 @@ Released before this repository tracked the plugin source.
 
 ### Added
 
-- Poll the Bridge 90.9 playlist API every 30 seconds while a Bridge 90.9 stream
+- Poll the 90.9 The Bridge playlist API every 30 seconds while the station
   plays, and show the current song with `cliamp.message`.
 
 [Unreleased]: https://github.com/bricemciver/cliamp-plugin-bridge909/compare/v1.1.0...HEAD
